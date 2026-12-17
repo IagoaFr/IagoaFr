@@ -1,5 +1,5 @@
 <h1 align="center">Iago França</h1>
-<p align="center"><b>Analista de Dados & BI</b> · Power BI · DAX · Python · SQL · Power Platform</p>
+<p align="center"><b>Analista de Dados & BI</b> · Power BI · DAX · Power Query · SQL · Power Platform</p>
 
 <p align="center">
   <a href="https://iagoafr.github.io"><img src="https://img.shields.io/badge/Portfólio-iagoafr.github.io-F2C811?style=for-the-badge&logo=githubpages&logoColor=black"></a>
@@ -11,11 +11,11 @@
 
 ### Sobre mim
 
-Analista de Dados e BI na **Tata Consultancy Services**, há mais de 4 anos em projetos de grande escala para a **Vale**. Construo soluções de dados ponta a ponta: coleta com Power Apps e Python, modelagem e DAX, e dashboards executivos publicados no Power BI Service com governança.
+Analista de Dados e BI na **Tata Consultancy Services**, há mais de 4 anos em projetos de grande escala para a **Vale**. Construo soluções de dados ponta a ponta: dados no SharePoint e no SQL Server, tratamento no Power Query, modelagem e DAX, e dashboards executivos publicados no Power BI Service com governança.
 
-- 📊 Criei **do zero, em 2 meses**, a solução de dados do projeto GMO: app de coleta, modelo, Dashboard 360 e painel de gestão contratual
-- 🐍 Automatizei com **Python** a coleta de SQL e ServiceNow, que era manual, e o Power BI passou a atualizar sozinho
-- 🏗️ Venho de **Arquitetura de Soluções**, então documentação, padronização e governança fazem parte de como entrego dados
+- 📊 Criei **do zero, em 2 meses**, a solução de dados do projeto GMO (em andamento): protótipo com dados fictícios validado com a gestão, Dashboard 360 e painel de gestão contratual atualizando sozinhos a partir do SharePoint, e app em Power Apps em evolução
+- 🔄 Na Equipe Workplace, liguei o Power BI direto ao SharePoint com os dados do ServiceNow e criei uma **view no SQL Server** para o dashboard: os painéis da liderança passaram a atualizar sozinhos
+- 🏗️ Venho de **Arquitetura de Soluções** (com foco em Infraestrutura e factsheets no LeanIX), então documentação, padronização e governança fazem parte de como entrego dados
 - 🎯 Buscando posição **Pleno ou Sênior em Dados**
 
 ### Projetos em destaque
@@ -23,28 +23,28 @@ Analista de Dados e BI na **Tata Consultancy Services**, há mais de 4 anos em p
 | Projeto | O que mostra | Stack |
 |---|---|---|
 | [**Dashboard de Vendas**](https://github.com/IagoaFr/dashboard-vendas-powerbi) | Relatório com comparação ano contra ano, árvore de decomposição, devoluções e parâmetro de campo ([ver ao vivo](https://app.powerbi.com/view?r=eyJrIjoiYTM4NjI2MGMtYzNhYy00ODZhLWE1NmEtODhjOWI2MzU3Y2UxIiwidCI6IjJjY2NjNTE4LWUxNjUtNDE0NC1hYWQ0LTRlNWMxZjYwMjJlMiJ9)) | Power BI · DAX · Power Query |
-| [**Solução de dados GMO**](https://iagoafr.github.io/#projetos) | Arquitetura ponta a ponta: Power Apps → SharePoint → Power BI Service | Power Platform · DAX |
-| [**Automação de coleta**](https://iagoafr.github.io/#projetos) | ETL em Python substituindo extração manual de SQL e ServiceNow | Python · Pandas · SQL · APIs |
+| [**Solução de dados GMO**](https://iagoafr.github.io/#projetos) | Em andamento: Excel no SharePoint → Power Query → Power BI Service, com app em Power Apps em evolução | Power Query · DAX · Power Apps |
+| [**Painéis da liderança (Workplace)**](https://iagoafr.github.io/#projetos) | Atualização automática pelo SharePoint e view no SQL Server, no lugar da montagem manual | Power BI · SQL Server · SharePoint |
 
 ### Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
 ![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Python](https://img.shields.io/badge/Python_(em_estudo)-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### Formação e certificações
+### Formação e cursos
 
 - 🎓 Gestão de TI · FAM (2018 – 2020)
-- ☁️ **AZ-900** Azure Fundamentals · Microsoft
 - 📈 Power BI Impressionador (118 h) e Análise de Dados Impressionadora (216 h) · Hashtag Treinamentos
+- 📚 Em andamento: Python Impressionador e SQL Impressionador · Hashtag Treinamentos
+- ☁️ Preparação para a certificação **AZ-900** Azure Fundamentals · Microsoft
 
 ---
 
