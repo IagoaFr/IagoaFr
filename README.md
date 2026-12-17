@@ -39,12 +39,12 @@ Analista de Dados e BI na **Tata Consultancy Services**, há mais de 4 anos em p
 ![Python](https://img.shields.io/badge/Python_(em_estudo)-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### Formação e cursos
+### Formação, certificação e cursos
 
 - 🎓 Gestão de TI · FAM (2018 – 2020)
+- ☁️ **AZ-900** Azure Fundamentals · Microsoft (nov/2024)
 - 📈 Power BI Impressionador (118 h) e Análise de Dados Impressionadora (216 h) · Hashtag Treinamentos
 - 📚 Em andamento: Python Impressionador e SQL Impressionador · Hashtag Treinamentos
-- ☁️ Preparação para a certificação **AZ-900** Azure Fundamentals · Microsoft
 
 ---
 
