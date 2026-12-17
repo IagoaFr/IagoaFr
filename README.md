@@ -14,7 +14,7 @@
 Analista de Dados e BI na **Tata Consultancy Services**, há mais de 4 anos em projetos de grande escala para a **Vale**. Construo soluções de dados ponta a ponta: coleta com Power Apps e Python, modelagem e DAX, e dashboards executivos publicados no Power BI Service com governança.
 
 - 📊 Criei **do zero, em 2 meses**, a solução de dados do projeto GMO: app de coleta, modelo, Dashboard 360 e painel de gestão contratual
-- 🐍 Automatizei com **Python** a coleta de SQL e ServiceNow que era manual a cada 3 dias, e o Power BI passou a atualizar sozinho
+- 🐍 Automatizei com **Python** a coleta de SQL e ServiceNow, que era manual, e o Power BI passou a atualizar sozinho
 - 🏗️ Venho de **Arquitetura de Soluções**, então documentação, padronização e governança fazem parte de como entrego dados
 - 🎯 Buscando posição **Pleno ou Sênior em Dados**
 
