@@ -61,12 +61,12 @@ Analista de Dados e BI na **Tata Consultancy Services**, há mais de 4 anos em p
 
 ### 🔄 Como eu trabalho
 
-| Etapa | O que eu faço | Entrega |
-|:---:|---|---|
-| **1. Entender** | Converso com quem vai usar os dados e levanto as perguntas de negócio | Indicadores e regras definidos |
-| **2. Prototipar** | Monto o painel com dados fictícios | Layout e cálculos validados sem expor dados reais |
-| **3. Validar** | Reviso o protótipo com a gestão | Aprovação antes de ligar os dados reais |
-| **4. Publicar** | Conecto as fontes reais no Power BI Service | Controle de acesso, confidencialidade e atualização automática |
-| **5. Evoluir** | Acompanho o uso e faço melhorias contínuas | Novas visões, ajustes e automações |
+Adapto o jeito de trabalhar ao tipo de demanda:
 
-> Documento regras de negócio, fontes e decisões de modelagem em cada etapa. Essa disciplina vem da minha base em Arquitetura de Soluções.
+| Tipo de demanda | Como eu conduzo | Exemplo real |
+|---|---|---|
+| 🆕 **Solução do zero** | Entendo o problema, prototipo com dados fictícios, valido com a gestão e só então conecto os dados reais | Projeto GMO (Vale): dashboard no ar em 2 meses e em evolução contínua |
+| 🛠️ **Sustentação e melhoria** | Assumo painéis em uso, corrijo, ajusto e evoluo conforme a necessidade da liderança | Equipe Workplace (Vale): manutenção até o fim do projeto |
+| ⚙️ **Automação de dados** | Tiro etapas manuais do caminho, ligando o Power BI direto à fonte | SharePoint lido direto pelo Power Query e view no SQL Server |
+| 📱 **Coleta na origem** | Crio apps para os dados entrarem já organizados | App em Power Apps do GMO, em melhoria contínua |
+| 📋 **Documentação e governança** | Registro regras de negócio, fontes e decisões; publico com controle de acesso e confidencialidade | Base de Arquitetura de Soluções: TAC, HLD, LLD, POC e factsheets no LeanIX |
