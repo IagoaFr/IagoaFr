@@ -61,8 +61,12 @@ Analista de Dados e BI na **Tata Consultancy Services**, há mais de 4 anos em p
 
 ### 🔄 Como eu trabalho
 
-```
-Entender o problema  →  Protótipo com dados fictícios  →  Validação com a gestão  →  Dados reais + governança  →  Evolução contínua
-```
+| Etapa | O que eu faço | Entrega |
+|:---:|---|---|
+| **1. Entender** | Converso com quem vai usar os dados e levanto as perguntas de negócio | Indicadores e regras definidos |
+| **2. Prototipar** | Monto o painel com dados fictícios | Layout e cálculos validados sem expor dados reais |
+| **3. Validar** | Reviso o protótipo com a gestão | Aprovação antes de ligar os dados reais |
+| **4. Publicar** | Conecto as fontes reais no Power BI Service | Controle de acesso, confidencialidade e atualização automática |
+| **5. Evoluir** | Acompanho o uso e faço melhorias contínuas | Novas visões, ajustes e automações |
 
-Cada etapa é documentada: regras de negócio, fonte de cada dado e decisões de modelagem. Essa disciplina vem da minha base em Arquitetura de Soluções.
+> Documento regras de negócio, fontes e decisões de modelagem em cada etapa. Essa disciplina vem da minha base em Arquitetura de Soluções.
