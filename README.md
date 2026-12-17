@@ -14,7 +14,7 @@
 Analista de Dados e BI na **Tata Consultancy Services**, há mais de 4 anos em projetos de grande escala para a **Vale**. Construo soluções de dados ponta a ponta: dados no SharePoint e no SQL Server, tratamento no Power Query, modelagem e DAX, e dashboards executivos publicados no Power BI Service com governança.
 
 - 📊 Criei **do zero, em 2 meses**, a solução de dados do projeto GMO (em andamento): protótipo com dados fictícios validado com a gestão, Dashboard 360 e painel de gestão contratual atualizando sozinhos a partir do SharePoint, e app em Power Apps em evolução. Sou administrador do workspace no Power BI Service (licença Pro)
-- 🔄 Na Equipe Workplace, cuidei dos painéis da liderança até o fim do projeto: liguei o Power BI direto ao SharePoint com os dados do ServiceNow, criei uma **view no SQL Server** para o dashboard e os painéis passaram a se atualizar sozinhos, com manutenção e melhoria contínua
+- 🔄 Na Equipe Workplace, mantive o relatório executivo das **salas de videoconferência** da Vale até o fim do projeto, atendendo Vale e HP: criei do zero a página de chamados do ServiceNow, liguei o Power BI direto ao SharePoint e criei uma **view no SQL Server** para o dashboard
 - 🏗️ Venho de **Arquitetura de Soluções** (com foco em Infraestrutura e factsheets no LeanIX), então documentação, padronização e governança fazem parte de como entrego dados
 - 🎯 Buscando posição **Pleno ou Sênior em Dados**
 
@@ -24,7 +24,7 @@ Analista de Dados e BI na **Tata Consultancy Services**, há mais de 4 anos em p
 |---|---|---|
 | [**Dashboard de Vendas**](https://github.com/IagoaFr/dashboard-vendas-powerbi) | Relatório com comparação ano contra ano, árvore de decomposição, devoluções e parâmetro de campo ([ver ao vivo](https://app.powerbi.com/view?r=eyJrIjoiYTM4NjI2MGMtYzNhYy00ODZhLWE1NmEtODhjOWI2MzU3Y2UxIiwidCI6IjJjY2NjNTE4LWUxNjUtNDE0NC1hYWQ0LTRlNWMxZjYwMjJlMiJ9)) | Power BI · DAX · Power Query |
 | [**Solução de dados GMO**](https://iagoafr.github.io/#projetos) | Em andamento: Excel no SharePoint → Power Query → Power BI Service, com app em Power Apps em evolução | Power Query · DAX · Power Apps |
-| [**Painéis da liderança (Workplace)**](https://iagoafr.github.io/#projetos) | Antes: exportar e montar a base à mão. Depois: SharePoint + view no SQL Server e atualização automática, com manutenção contínua | Power BI · SQL Server · SharePoint |
+| [**Salas de videoconferência (Workplace)**](https://iagoafr.github.io/#projetos) | Relatório de 7 páginas mantido para Vale e HP, com página de chamados criada do zero e atualização automática (SharePoint + view no SQL Server) | Power BI · SQL Server · SharePoint |
 
 ### Stack
 
