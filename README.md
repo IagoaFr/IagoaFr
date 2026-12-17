@@ -46,10 +46,23 @@ Analista de Dados e BI na **Tata Consultancy Services**, há mais de 4 anos em p
 - 📈 Power BI Impressionador (118 h) e Análise de Dados Impressionadora (216 h) · Hashtag Treinamentos
 - 📚 Em andamento: Python Impressionador e SQL Impressionador · Hashtag Treinamentos
 
----
+### 📊 Projeto em destaque: Vendas e Devoluções de um Varejo Global
+
+<a href="https://iagoafr.github.io/dashboard-vendas/"><img src="https://raw.githubusercontent.com/IagoaFr/dashboard-vendas-powerbi/main/img/02-geral.jpg" alt="Dashboard de Vendas em Power BI" width="100%"></a>
+
+| Faturamento 2021 | Crescimento vs 2020 | Vendas na América do Norte | Custo das devoluções |
+|:---:|:---:|:---:|:---:|
+| **US$ 5,98 mi** | **+174%** | **61%** | **2,84%** do faturamento |
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=IagoaFr&show_icons=true&theme=tokyonight&hide_border=true&count_private=true">
+  <a href="https://iagoafr.github.io/dashboard-vendas/">▶ Abrir o relatório interativo</a> ·
+  <a href="https://github.com/IagoaFr/dashboard-vendas-powerbi">📂 Ver o estudo completo (Power Query, modelo e DAX)</a>
 </p>
 
-![Snake animation](https://github.com/IagoaFr/IagoaFr/blob/output/github-contribution-grid-snake.svg)
+### 🔄 Como eu trabalho
+
+```
+Entender o problema  →  Protótipo com dados fictícios  →  Validação com a gestão  →  Dados reais + governança  →  Evolução contínua
+```
+
+Cada etapa é documentada: regras de negócio, fonte de cada dado e decisões de modelagem. Essa disciplina vem da minha base em Arquitetura de Soluções.
