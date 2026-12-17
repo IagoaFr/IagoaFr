@@ -13,7 +13,7 @@
 
 Analista de Dados e BI na **Tata Consultancy Services**, há mais de 4 anos em projetos de grande escala para a **Vale**. Construo soluções de dados ponta a ponta: dados no SharePoint e no SQL Server, tratamento no Power Query, modelagem e DAX, e dashboards executivos publicados no Power BI Service com governança.
 
-- 📊 Criei **do zero, em 2 meses**, a solução de dados do projeto GMO (em andamento): protótipo com dados fictícios validado com a gestão, Dashboard 360 e painel de gestão contratual atualizando sozinhos a partir do SharePoint, e app em Power Apps em evolução
+- 📊 Criei **do zero, em 2 meses**, a solução de dados do projeto GMO (em andamento): protótipo com dados fictícios validado com a gestão, Dashboard 360 e painel de gestão contratual atualizando sozinhos a partir do SharePoint, e app em Power Apps em evolução. Sou administrador do workspace no Power BI Service (licença Pro)
 - 🔄 Na Equipe Workplace, cuidei dos painéis da liderança até o fim do projeto: liguei o Power BI direto ao SharePoint com os dados do ServiceNow, criei uma **view no SQL Server** para o dashboard e os painéis passaram a se atualizar sozinhos, com manutenção e melhoria contínua
 - 🏗️ Venho de **Arquitetura de Soluções** (com foco em Infraestrutura e factsheets no LeanIX), então documentação, padronização e governança fazem parte de como entrego dados
 - 🎯 Buscando posição **Pleno ou Sênior em Dados**
