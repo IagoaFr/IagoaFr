@@ -24,6 +24,7 @@ Analista de Dados e BI na **Tata Consultancy Services**, há mais de 4 anos em p
 |---|---|---|
 | [**Dashboard de Vendas**](https://app.powerbi.com/view?r=eyJrIjoiYTM4NjI2MGMtYzNhYy00ODZhLWE1NmEtODhjOWI2MzU3Y2UxIiwidCI6IjJjY2NjNTE4LWUxNjUtNDE0NC1hYWQ0LTRlNWMxZjYwMjJlMiJ9) | KPIs com comparação ano contra ano, mix de canais, ranking de produtos e drill por continente | Power BI · DAX · Power Query |
 | [**Solução de dados GMO**](https://iagoafr.github.io/#projetos) | Arquitetura ponta a ponta: Power Apps → SharePoint → Power BI Service | Power Platform · DAX |
+| [**Pipeline de análise de vendas**](https://github.com/IagoaFr/analise-vendas-python) | ETL em Python com validação de qualidade, modelo estrela em SQLite e análises SQL com window functions | Python · Pandas · SQL |
 | [**Automação de coleta**](https://iagoafr.github.io/#projetos) | ETL em Python substituindo extração manual de SQL e ServiceNow | Python · Pandas · SQL · APIs |
 
 ### Stack
